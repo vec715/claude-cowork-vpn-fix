@@ -14,6 +14,7 @@ Even worse: if traffic *does* route through the VPN, there's an MTU mismatch (VM
 **Symptoms:**
 - Cowork requests hang or timeout
 - Extremely slow responses
+
 ![Screenshot](screenshot.png)
 
 ## Quick Fix
